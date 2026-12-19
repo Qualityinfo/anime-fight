@@ -1,0 +1,6 @@
+{
+  "name": "RICHA — Arcade 16-Bit",
+  "description": "Jogo de luta arcade 16-bit estilo Street Fighter II com Bolsonaro, Lula, Kenji, Kuro, Goku, Khazan, Vegeta e Orlando.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

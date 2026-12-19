@@ -1,0 +1,2853 @@
+{
+  "kenji": {
+    "idle_1": {
+      "src": "./assets/sprites/kenji/idle_1.png",
+      "w": 115,
+      "h": 184,
+      "anchorX": 58,
+      "footY": 183
+    },
+    "idle_2": {
+      "src": "./assets/sprites/kenji/idle_2.png",
+      "w": 114,
+      "h": 178,
+      "anchorX": 53,
+      "footY": 177
+    },
+    "walk_1": {
+      "src": "./assets/sprites/kenji/walk_1.png",
+      "w": 119,
+      "h": 182,
+      "anchorX": 59,
+      "footY": 181
+    },
+    "walk_2": {
+      "src": "./assets/sprites/kenji/walk_2.png",
+      "w": 113,
+      "h": 182,
+      "anchorX": 57,
+      "footY": 181
+    },
+    "jump": {
+      "src": "./assets/sprites/kenji/jump.png",
+      "w": 110,
+      "h": 160,
+      "anchorX": 51,
+      "footY": 159
+    },
+    "crouch": {
+      "src": "./assets/sprites/kenji/crouch.png",
+      "w": 98,
+      "h": 131,
+      "anchorX": 49,
+      "footY": 130
+    },
+    "guard": {
+      "src": "./assets/sprites/kenji/guard.png",
+      "w": 112,
+      "h": 174,
+      "anchorX": 56,
+      "footY": 173
+    },
+    "hit": {
+      "src": "./assets/sprites/kenji/hit.png",
+      "w": 132,
+      "h": 181,
+      "anchorX": 67,
+      "footY": 180
+    },
+    "ko": {
+      "src": "./assets/sprites/kenji/ko.png",
+      "w": 184,
+      "h": 68,
+      "anchorX": 88,
+      "footY": 67
+    },
+    "light_punch": {
+      "src": "./assets/sprites/kenji/light_punch.png",
+      "w": 145,
+      "h": 184,
+      "anchorX": 58,
+      "footY": 183
+    },
+    "heavy_punch": {
+      "src": "./assets/sprites/kenji/heavy_punch.png",
+      "w": 176,
+      "h": 174,
+      "anchorX": 82,
+      "footY": 173
+    },
+    "light_kick": {
+      "src": "./assets/sprites/kenji/light_kick.png",
+      "w": 162,
+      "h": 184,
+      "anchorX": 64,
+      "footY": 183
+    },
+    "heavy_kick": {
+      "src": "./assets/sprites/kenji/heavy_kick.png",
+      "w": 167,
+      "h": 180,
+      "anchorX": 69,
+      "footY": 179
+    },
+    "special_1": {
+      "src": "./assets/sprites/kenji/special_1.png",
+      "w": 129,
+      "h": 167,
+      "anchorX": 57,
+      "footY": 166
+    },
+    "special_2": {
+      "src": "./assets/sprites/kenji/special_2.png",
+      "w": 163,
+      "h": 166,
+      "anchorX": 91,
+      "footY": 165
+    },
+    "victory": {
+      "src": "./assets/sprites/kenji/victory.png",
+      "w": 102,
+      "h": 189,
+      "anchorX": 43,
+      "footY": 188
+    },
+    "crouch_guard": {
+      "src": "./assets/sprites/kenji/crouch_guard.png",
+      "w": 112,
+      "h": 151,
+      "anchorX": 57,
+      "footY": 150
+    },
+    "crouch_punch": {
+      "src": "./assets/sprites/kenji/crouch_punch.png",
+      "w": 158,
+      "h": 147,
+      "anchorX": 68,
+      "footY": 146
+    },
+    "crouch_kick": {
+      "src": "./assets/sprites/kenji/crouch_kick.png",
+      "w": 187,
+      "h": 129,
+      "anchorX": 79,
+      "footY": 128
+    },
+    "jump_punch": {
+      "src": "./assets/sprites/kenji/jump_punch.png",
+      "w": 169,
+      "h": 176,
+      "anchorX": 70,
+      "footY": 175
+    },
+    "jump_kick": {
+      "src": "./assets/sprites/kenji/jump_kick.png",
+      "w": 182,
+      "h": 144,
+      "anchorX": 78,
+      "footY": 143
+    },
+    "knockdown": {
+      "src": "./assets/sprites/kenji/knockdown.png",
+      "w": 184,
+      "h": 158,
+      "anchorX": 82,
+      "footY": 157
+    },
+    "walk_3": {
+      "src": "./assets/sprites/kenji/walk_3.png",
+      "w": 97,
+      "h": 183,
+      "anchorX": 42,
+      "footY": 182
+    },
+    "walk_4": {
+      "src": "./assets/sprites/kenji/walk_4.png",
+      "w": 120,
+      "h": 180,
+      "anchorX": 59,
+      "footY": 179
+    },
+    "walk_5": {
+      "src": "./assets/sprites/kenji/walk_5.png",
+      "w": 114,
+      "h": 181,
+      "anchorX": 59,
+      "footY": 180
+    },
+    "walk_6": {
+      "src": "./assets/sprites/kenji/walk_6.png",
+      "w": 98,
+      "h": 183,
+      "anchorX": 42,
+      "footY": 182
+    }
+  },
+  "kuro": {
+    "idle_1": {
+      "src": "./assets/sprites/kuro/idle_1.png",
+      "w": 138,
+      "h": 165,
+      "anchorX": 71,
+      "footY": 164
+    },
+    "idle_2": {
+      "src": "./assets/sprites/kuro/idle_2.png",
+      "w": 140,
+      "h": 160,
+      "anchorX": 73,
+      "footY": 159
+    },
+    "walk_1": {
+      "src": "./assets/sprites/kuro/walk_1.png",
+      "w": 139,
+      "h": 164,
+      "anchorX": 75,
+      "footY": 163
+    },
+    "walk_2": {
+      "src": "./assets/sprites/kuro/walk_2.png",
+      "w": 141,
+      "h": 162,
+      "anchorX": 77,
+      "footY": 161
+    },
+    "jump": {
+      "src": "./assets/sprites/kuro/jump.png",
+      "w": 144,
+      "h": 150,
+      "anchorX": 76,
+      "footY": 149
+    },
+    "crouch": {
+      "src": "./assets/sprites/kuro/crouch.png",
+      "w": 141,
+      "h": 135,
+      "anchorX": 76,
+      "footY": 134
+    },
+    "heavy_kick": {
+      "src": "./assets/sprites/kuro/heavy_kick.png",
+      "w": 175,
+      "h": 168,
+      "anchorX": 80,
+      "footY": 167
+    },
+    "special_1": {
+      "src": "./assets/sprites/kuro/special_1.png",
+      "w": 138,
+      "h": 152,
+      "anchorX": 72,
+      "footY": 151
+    },
+    "special_2": {
+      "src": "./assets/sprites/kuro/special_2.png",
+      "w": 176,
+      "h": 154,
+      "anchorX": 90,
+      "footY": 153
+    },
+    "victory": {
+      "src": "./assets/sprites/kuro/victory.png",
+      "w": 135,
+      "h": 182,
+      "anchorX": 74,
+      "footY": 181
+    },
+    "guard": {
+      "src": "./assets/sprites/kuro/guard.png",
+      "w": 128,
+      "h": 172,
+      "anchorX": 66,
+      "footY": 171
+    },
+    "hit": {
+      "src": "./assets/sprites/kuro/hit.png",
+      "w": 153,
+      "h": 168,
+      "anchorX": 80,
+      "footY": 167
+    },
+    "ko": {
+      "src": "./assets/sprites/kuro/ko.png",
+      "w": 184,
+      "h": 58,
+      "anchorX": 89,
+      "footY": 57
+    },
+    "light_punch": {
+      "src": "./assets/sprites/kuro/light_punch.png",
+      "w": 157,
+      "h": 162,
+      "anchorX": 69,
+      "footY": 161
+    },
+    "heavy_punch": {
+      "src": "./assets/sprites/kuro/heavy_punch.png",
+      "w": 193,
+      "h": 158,
+      "anchorX": 84,
+      "footY": 157
+    },
+    "light_kick": {
+      "src": "./assets/sprites/kuro/light_kick.png",
+      "w": 180,
+      "h": 174,
+      "anchorX": 86,
+      "footY": 173
+    },
+    "crouch_guard": {
+      "src": "./assets/sprites/kuro/crouch_guard.png",
+      "w": 109,
+      "h": 122,
+      "anchorX": 59,
+      "footY": 121
+    },
+    "crouch_punch": {
+      "src": "./assets/sprites/kuro/crouch_punch.png",
+      "w": 191,
+      "h": 120,
+      "anchorX": 77,
+      "footY": 119
+    },
+    "crouch_kick": {
+      "src": "./assets/sprites/kuro/crouch_kick.png",
+      "w": 184,
+      "h": 116,
+      "anchorX": 81,
+      "footY": 115
+    },
+    "jump_punch": {
+      "src": "./assets/sprites/kuro/jump_punch.png",
+      "w": 119,
+      "h": 164,
+      "anchorX": 57,
+      "footY": 163
+    },
+    "jump_kick": {
+      "src": "./assets/sprites/kuro/jump_kick.png",
+      "w": 163,
+      "h": 152,
+      "anchorX": 75,
+      "footY": 151
+    },
+    "knockdown": {
+      "src": "./assets/sprites/kuro/knockdown.png",
+      "w": 177,
+      "h": 154,
+      "anchorX": 81,
+      "footY": 153
+    },
+    "walk_3": {
+      "src": "./assets/sprites/kuro/walk_3.png",
+      "w": 140,
+      "h": 170,
+      "anchorX": 75,
+      "footY": 169
+    },
+    "walk_4": {
+      "src": "./assets/sprites/kuro/walk_4.png",
+      "w": 141,
+      "h": 165,
+      "anchorX": 76,
+      "footY": 164
+    },
+    "walk_5": {
+      "src": "./assets/sprites/kuro/walk_5.png",
+      "w": 143,
+      "h": 164,
+      "anchorX": 79,
+      "footY": 163
+    },
+    "walk_6": {
+      "src": "./assets/sprites/kuro/walk_6.png",
+      "w": 139,
+      "h": 171,
+      "anchorX": 74,
+      "footY": 170
+    }
+  },
+  "vfx": {
+    "hadou_1": {
+      "src": "./assets/sprites/vfx/hadou_1.png",
+      "w": 112,
+      "h": 72,
+      "anchorX": 73,
+      "footY": 36
+    },
+    "hadou_2": {
+      "src": "./assets/sprites/vfx/hadou_2.png",
+      "w": 112,
+      "h": 72,
+      "anchorX": 73,
+      "footY": 36
+    },
+    "hadou_3": {
+      "src": "./assets/sprites/vfx/hadou_3.png",
+      "w": 112,
+      "h": 72,
+      "anchorX": 73,
+      "footY": 36
+    },
+    "raikiri_1": {
+      "src": "./assets/sprites/vfx/raikiri_1.png",
+      "w": 88,
+      "h": 96,
+      "anchorX": 44,
+      "footY": 48
+    },
+    "raikiri_2": {
+      "src": "./assets/sprites/vfx/raikiri_2.png",
+      "w": 88,
+      "h": 96,
+      "anchorX": 44,
+      "footY": 48
+    },
+    "imposto_1": {
+      "src": "./assets/sprites/vfx/imposto_1.png",
+      "w": 177,
+      "h": 63,
+      "anchorX": 89,
+      "footY": 32
+    },
+    "imposto_2": {
+      "src": "./assets/sprites/vfx/imposto_2.png",
+      "w": 177,
+      "h": 63,
+      "anchorX": 89,
+      "footY": 32
+    },
+    "imposto_3": {
+      "src": "./assets/sprites/vfx/imposto_3.png",
+      "w": 177,
+      "h": 63,
+      "anchorX": 89,
+      "footY": 32
+    },
+    "kame_beam_1": {
+      "src": "./assets/sprites/vfx/kame_beam_1.png",
+      "w": 64,
+      "h": 72,
+      "anchorX": 0,
+      "footY": 36
+    },
+    "kame_head_1": {
+      "src": "./assets/sprites/vfx/kame_head_1.png",
+      "w": 80,
+      "h": 88,
+      "anchorX": 40,
+      "footY": 44
+    },
+    "kame_beam_2": {
+      "src": "./assets/sprites/vfx/kame_beam_2.png",
+      "w": 64,
+      "h": 72,
+      "anchorX": 0,
+      "footY": 36
+    },
+    "kame_head_2": {
+      "src": "./assets/sprites/vfx/kame_head_2.png",
+      "w": 80,
+      "h": 88,
+      "anchorX": 40,
+      "footY": 44
+    },
+    "crimson_1": {
+      "src": "./assets/sprites/vfx/crimson_1.png",
+      "w": 112,
+      "h": 72,
+      "anchorX": 73,
+      "footY": 36
+    },
+    "crimson_2": {
+      "src": "./assets/sprites/vfx/crimson_2.png",
+      "w": 112,
+      "h": 72,
+      "anchorX": 73,
+      "footY": 36
+    },
+    "crimson_3": {
+      "src": "./assets/sprites/vfx/crimson_3.png",
+      "w": 112,
+      "h": 72,
+      "anchorX": 73,
+      "footY": 36
+    },
+    "bigbang_beam_1": {
+      "src": "./assets/sprites/vfx/bigbang_beam_1.png",
+      "w": 64,
+      "h": 76,
+      "anchorX": 0,
+      "footY": 38
+    },
+    "bigbang_head_1": {
+      "src": "./assets/sprites/vfx/bigbang_head_1.png",
+      "w": 84,
+      "h": 92,
+      "anchorX": 42,
+      "footY": 46
+    },
+    "bigbang_beam_2": {
+      "src": "./assets/sprites/vfx/bigbang_beam_2.png",
+      "w": 64,
+      "h": 76,
+      "anchorX": 0,
+      "footY": 38
+    },
+    "bigbang_head_2": {
+      "src": "./assets/sprites/vfx/bigbang_head_2.png",
+      "w": 84,
+      "h": 92,
+      "anchorX": 42,
+      "footY": 46
+    },
+    "knife_1": {
+      "src": "./assets/sprites/vfx/knife_1.png",
+      "w": 76,
+      "h": 28,
+      "anchorX": 49,
+      "footY": 14
+    },
+    "knife_2": {
+      "src": "./assets/sprites/vfx/knife_2.png",
+      "w": 76,
+      "h": 28,
+      "anchorX": 49,
+      "footY": 14
+    },
+    "cloroquina_1": {
+      "src": "./assets/sprites/vfx/cloroquina_1.png",
+      "w": 76,
+      "h": 44,
+      "anchorX": 46,
+      "footY": 22
+    },
+    "cloroquina_2": {
+      "src": "./assets/sprites/vfx/cloroquina_2.png",
+      "w": 76,
+      "h": 44,
+      "anchorX": 46,
+      "footY": 22
+    },
+    "cloroquina_3": {
+      "src": "./assets/sprites/vfx/cloroquina_3.png",
+      "w": 76,
+      "h": 44,
+      "anchorX": 46,
+      "footY": 22
+    },
+    "bullet_1": {
+      "src": "./assets/sprites/vfx/bullet_1.png",
+      "w": 60,
+      "h": 18,
+      "anchorX": 48,
+      "footY": 9
+    },
+    "bullet_2": {
+      "src": "./assets/sprites/vfx/bullet_2.png",
+      "w": 60,
+      "h": 18,
+      "anchorX": 48,
+      "footY": 9
+    },
+    "muzzle_1": {
+      "src": "./assets/sprites/vfx/muzzle_1.png",
+      "w": 56,
+      "h": 44,
+      "anchorX": 6,
+      "footY": 22
+    },
+    "muzzle_2": {
+      "src": "./assets/sprites/vfx/muzzle_2.png",
+      "w": 56,
+      "h": 44,
+      "anchorX": 6,
+      "footY": 22
+    },
+    "airwave_1": {
+      "src": "./assets/sprites/vfx/airwave_1.png",
+      "w": 92,
+      "h": 96,
+      "anchorX": 66,
+      "footY": 48
+    },
+    "airwave_2": {
+      "src": "./assets/sprites/vfx/airwave_2.png",
+      "w": 92,
+      "h": 96,
+      "anchorX": 66,
+      "footY": 48
+    },
+    "airwave_3": {
+      "src": "./assets/sprites/vfx/airwave_3.png",
+      "w": 92,
+      "h": 96,
+      "anchorX": 66,
+      "footY": 48
+    },
+    "stand_idle": {
+      "src": "./assets/sprites/star_platinum/stand_idle.png",
+      "w": 116,
+      "h": 204,
+      "anchorX": 48,
+      "footY": 203
+    },
+    "stand_punch": {
+      "src": "./assets/sprites/star_platinum/stand_punch.png",
+      "w": 202,
+      "h": 190,
+      "anchorX": 75,
+      "footY": 189
+    },
+    "stand_upper": {
+      "src": "./assets/sprites/star_platinum/stand_upper.png",
+      "w": 119,
+      "h": 203,
+      "anchorX": 61,
+      "footY": 202
+    },
+    "stand_kick": {
+      "src": "./assets/sprites/star_platinum/stand_kick.png",
+      "w": 206,
+      "h": 162,
+      "anchorX": 64,
+      "footY": 161
+    },
+    "stand_ora_1": {
+      "src": "./assets/sprites/star_platinum/stand_ora_1.png",
+      "w": 206,
+      "h": 195,
+      "anchorX": 93,
+      "footY": 194
+    },
+    "stand_ora_2": {
+      "src": "./assets/sprites/star_platinum/stand_ora_2.png",
+      "w": 205,
+      "h": 193,
+      "anchorX": 95,
+      "footY": 192
+    },
+    "star_finger_1": {
+      "src": "./assets/sprites/vfx/star_finger_1.png",
+      "w": 264,
+      "h": 72,
+      "anchorX": 16,
+      "footY": 36
+    },
+    "star_finger_2": {
+      "src": "./assets/sprites/vfx/star_finger_2.png",
+      "w": 264,
+      "h": 72,
+      "anchorX": 16,
+      "footY": 36
+    },
+    "star_finger_3": {
+      "src": "./assets/sprites/vfx/star_finger_3.png",
+      "w": 264,
+      "h": 72,
+      "anchorX": 16,
+      "footY": 36
+    },
+    "sukuna_sprint": {
+      "src": "./assets/sprites/vfx/sukuna_sprint.png",
+      "w": 133,
+      "h": 192,
+      "anchorX": 72,
+      "footY": 191
+    },
+    "sukuna_throne": {
+      "src": "./assets/sprites/vfx/sukuna_throne.png",
+      "w": 249,
+      "h": 265,
+      "anchorX": 125,
+      "footY": 264
+    },
+    "fire_arrow": {
+      "src": "./assets/sprites/vfx/fire_arrow.png",
+      "w": 184,
+      "h": 94,
+      "anchorX": 92,
+      "footY": 93
+    },
+    "light_laugh": {
+      "src": "./assets/sprites/vfx/light_laugh.png",
+      "w": 180,
+      "h": 200,
+      "anchorX": 90,
+      "footY": 199
+    },
+    "light_write": {
+      "src": "./assets/sprites/vfx/light_write.png",
+      "w": 167,
+      "h": 192,
+      "anchorX": 79,
+      "footY": 191
+    },
+    "ryuk_attack": {
+      "src": "./assets/sprites/vfx/ryuk_attack.png",
+      "w": 205,
+      "h": 182,
+      "anchorX": 103,
+      "footY": 181
+    },
+    "madara_susanoo": {
+      "src": "./assets/sprites/vfx/madara_susanoo.png",
+      "w": 279,
+      "h": 286,
+      "anchorX": 140,
+      "footY": 285
+    },
+    "madara_susanoo_slash": {
+      "src": "./assets/sprites/vfx/madara_susanoo_slash.png",
+      "w": 289,
+      "h": 292,
+      "anchorX": 145,
+      "footY": 291
+    },
+    "madara_juubi": {
+      "src": "./assets/sprites/vfx/madara_juubi.png",
+      "w": 273,
+      "h": 274,
+      "anchorX": 137,
+      "footY": 273
+    },
+    "madara_meteor": {
+      "src": "./assets/sprites/vfx/madara_meteor.png",
+      "w": 178,
+      "h": 102,
+      "anchorX": 89,
+      "footY": 101
+    }
+  },
+  "lula": {
+    "idle_1": {
+      "src": "./assets/sprites/lula/idle_1.png",
+      "w": 108,
+      "h": 184,
+      "anchorX": 52,
+      "footY": 183
+    },
+    "idle_2": {
+      "src": "./assets/sprites/lula/idle_2.png",
+      "w": 108,
+      "h": 184,
+      "anchorX": 52,
+      "footY": 183
+    },
+    "walk_2": {
+      "src": "./assets/sprites/lula/walk_2.png",
+      "w": 112,
+      "h": 187,
+      "anchorX": 56,
+      "footY": 186
+    },
+    "walk_1": {
+      "src": "./assets/sprites/lula/walk_1.png",
+      "w": 119,
+      "h": 188,
+      "anchorX": 55,
+      "footY": 187
+    },
+    "light_punch": {
+      "src": "./assets/sprites/lula/light_punch.png",
+      "w": 141,
+      "h": 182,
+      "anchorX": 53,
+      "footY": 181
+    },
+    "heavy_punch": {
+      "src": "./assets/sprites/lula/heavy_punch.png",
+      "w": 168,
+      "h": 173,
+      "anchorX": 70,
+      "footY": 172
+    },
+    "light_kick": {
+      "src": "./assets/sprites/lula/light_kick.png",
+      "w": 150,
+      "h": 181,
+      "anchorX": 59,
+      "footY": 180
+    },
+    "heavy_kick": {
+      "src": "./assets/sprites/lula/heavy_kick.png",
+      "w": 168,
+      "h": 177,
+      "anchorX": 64,
+      "footY": 176
+    },
+    "special_2": {
+      "src": "./assets/sprites/lula/special_2.png",
+      "w": 158,
+      "h": 167,
+      "anchorX": 81,
+      "footY": 166
+    },
+    "crouch": {
+      "src": "./assets/sprites/lula/crouch.png",
+      "w": 113,
+      "h": 146,
+      "anchorX": 55,
+      "footY": 145
+    },
+    "crouch_punch": {
+      "src": "./assets/sprites/lula/crouch_punch.png",
+      "w": 166,
+      "h": 140,
+      "anchorX": 72,
+      "footY": 139
+    },
+    "crouch_kick": {
+      "src": "./assets/sprites/lula/crouch_kick.png",
+      "w": 183,
+      "h": 128,
+      "anchorX": 79,
+      "footY": 127
+    },
+    "jump": {
+      "src": "./assets/sprites/lula/jump.png",
+      "w": 108,
+      "h": 171,
+      "anchorX": 50,
+      "footY": 170
+    },
+    "jump_punch": {
+      "src": "./assets/sprites/lula/jump_punch.png",
+      "w": 152,
+      "h": 166,
+      "anchorX": 58,
+      "footY": 165
+    },
+    "jump_kick": {
+      "src": "./assets/sprites/lula/jump_kick.png",
+      "w": 176,
+      "h": 156,
+      "anchorX": 74,
+      "footY": 155
+    },
+    "guard": {
+      "src": "./assets/sprites/lula/guard.png",
+      "w": 103,
+      "h": 169,
+      "anchorX": 50,
+      "footY": 168
+    },
+    "crouch_guard": {
+      "src": "./assets/sprites/lula/crouch_guard.png",
+      "w": 95,
+      "h": 123,
+      "anchorX": 46,
+      "footY": 122
+    },
+    "hit": {
+      "src": "./assets/sprites/lula/hit.png",
+      "w": 135,
+      "h": 170,
+      "anchorX": 62,
+      "footY": 169
+    },
+    "ko": {
+      "src": "./assets/sprites/lula/ko.png",
+      "w": 186,
+      "h": 52,
+      "anchorX": 93,
+      "footY": 51
+    },
+    "special_1": {
+      "src": "./assets/sprites/lula/special_1.png",
+      "w": 121,
+      "h": 163,
+      "anchorX": 59,
+      "footY": 162
+    },
+    "victory": {
+      "src": "./assets/sprites/lula/victory.png",
+      "w": 108,
+      "h": 190,
+      "anchorX": 46,
+      "footY": 189
+    },
+    "walk_3": {
+      "src": "./assets/sprites/lula/walk_3.png",
+      "w": 104,
+      "h": 190,
+      "anchorX": 48,
+      "footY": 189
+    },
+    "walk_4": {
+      "src": "./assets/sprites/lula/walk_4.png",
+      "w": 115,
+      "h": 189,
+      "anchorX": 53,
+      "footY": 188
+    },
+    "walk_5": {
+      "src": "./assets/sprites/lula/walk_5.png",
+      "w": 109,
+      "h": 188,
+      "anchorX": 53,
+      "footY": 187
+    },
+    "walk_6": {
+      "src": "./assets/sprites/lula/walk_6.png",
+      "w": 104,
+      "h": 190,
+      "anchorX": 48,
+      "footY": 189
+    }
+  },
+  "goku": {
+    "walk_1": {
+      "src": "./assets/sprites/goku/walk_1.png",
+      "w": 142,
+      "h": 171,
+      "anchorX": 84,
+      "footY": 170
+    },
+    "walk_2": {
+      "src": "./assets/sprites/goku/walk_2.png",
+      "w": 139,
+      "h": 169,
+      "anchorX": 79,
+      "footY": 168
+    },
+    "walk_3": {
+      "src": "./assets/sprites/goku/walk_3.png",
+      "w": 139,
+      "h": 171,
+      "anchorX": 79,
+      "footY": 170
+    },
+    "walk_4": {
+      "src": "./assets/sprites/goku/walk_4.png",
+      "w": 142,
+      "h": 172,
+      "anchorX": 82,
+      "footY": 171
+    },
+    "walk_5": {
+      "src": "./assets/sprites/goku/walk_5.png",
+      "w": 139,
+      "h": 169,
+      "anchorX": 79,
+      "footY": 168
+    },
+    "walk_6": {
+      "src": "./assets/sprites/goku/walk_6.png",
+      "w": 139,
+      "h": 170,
+      "anchorX": 78,
+      "footY": 169
+    },
+    "crouch": {
+      "src": "./assets/sprites/goku/crouch.png",
+      "w": 135,
+      "h": 169,
+      "anchorX": 71,
+      "footY": 168
+    },
+    "crouch_punch": {
+      "src": "./assets/sprites/goku/crouch_punch.png",
+      "w": 147,
+      "h": 168,
+      "anchorX": 74,
+      "footY": 167
+    },
+    "crouch_kick": {
+      "src": "./assets/sprites/goku/crouch_kick.png",
+      "w": 154,
+      "h": 165,
+      "anchorX": 73,
+      "footY": 164
+    },
+    "jump": {
+      "src": "./assets/sprites/goku/jump.png",
+      "w": 141,
+      "h": 148,
+      "anchorX": 75,
+      "footY": 147
+    },
+    "jump_punch": {
+      "src": "./assets/sprites/goku/jump_punch.png",
+      "w": 147,
+      "h": 144,
+      "anchorX": 78,
+      "footY": 143
+    },
+    "jump_kick": {
+      "src": "./assets/sprites/goku/jump_kick.png",
+      "w": 144,
+      "h": 156,
+      "anchorX": 72,
+      "footY": 155
+    },
+    "guard": {
+      "src": "./assets/sprites/goku/guard.png",
+      "w": 144,
+      "h": 172,
+      "anchorX": 80,
+      "footY": 171
+    },
+    "crouch_guard": {
+      "src": "./assets/sprites/goku/crouch_guard.png",
+      "w": 141,
+      "h": 146,
+      "anchorX": 76,
+      "footY": 145
+    },
+    "hit": {
+      "src": "./assets/sprites/goku/hit.png",
+      "w": 164,
+      "h": 167,
+      "anchorX": 76,
+      "footY": 166
+    },
+    "light_punch": {
+      "src": "./assets/sprites/goku/light_punch.png",
+      "w": 153,
+      "h": 162,
+      "anchorX": 81,
+      "footY": 161
+    },
+    "heavy_punch": {
+      "src": "./assets/sprites/goku/heavy_punch.png",
+      "w": 153,
+      "h": 156,
+      "anchorX": 80,
+      "footY": 155
+    },
+    "light_kick": {
+      "src": "./assets/sprites/goku/light_kick.png",
+      "w": 150,
+      "h": 171,
+      "anchorX": 76,
+      "footY": 170
+    },
+    "idle_1": {
+      "src": "./assets/sprites/goku/idle_1.png",
+      "w": 144,
+      "h": 172,
+      "anchorX": 80,
+      "footY": 171
+    },
+    "idle_2": {
+      "src": "./assets/sprites/goku/idle_2.png",
+      "w": 142,
+      "h": 171,
+      "anchorX": 84,
+      "footY": 170
+    },
+    "heavy_kick": {
+      "src": "./assets/sprites/goku/heavy_kick.png",
+      "w": 150,
+      "h": 171,
+      "anchorX": 76,
+      "footY": 170
+    },
+    "special_1": {
+      "src": "./assets/sprites/goku/special_1.png",
+      "w": 141,
+      "h": 146,
+      "anchorX": 76,
+      "footY": 145
+    },
+    "special_2": {
+      "src": "./assets/sprites/goku/special_2.png",
+      "w": 153,
+      "h": 156,
+      "anchorX": 80,
+      "footY": 155
+    },
+    "ko": {
+      "src": "./assets/sprites/goku/ko.png",
+      "w": 164,
+      "h": 167,
+      "anchorX": 76,
+      "footY": 166
+    },
+    "victory": {
+      "src": "./assets/sprites/goku/victory.png",
+      "w": 144,
+      "h": 172,
+      "anchorX": 80,
+      "footY": 171
+    }
+  },
+  "khazan": {
+    "walk_1": {
+      "src": "./assets/sprites/khazan/walk_1.png",
+      "w": 158,
+      "h": 180,
+      "anchorX": 81,
+      "footY": 179
+    },
+    "walk_2": {
+      "src": "./assets/sprites/khazan/walk_2.png",
+      "w": 159,
+      "h": 178,
+      "anchorX": 85,
+      "footY": 177
+    },
+    "walk_3": {
+      "src": "./assets/sprites/khazan/walk_3.png",
+      "w": 159,
+      "h": 187,
+      "anchorX": 87,
+      "footY": 186
+    },
+    "walk_4": {
+      "src": "./assets/sprites/khazan/walk_4.png",
+      "w": 158,
+      "h": 181,
+      "anchorX": 81,
+      "footY": 180
+    },
+    "walk_5": {
+      "src": "./assets/sprites/khazan/walk_5.png",
+      "w": 158,
+      "h": 179,
+      "anchorX": 84,
+      "footY": 178
+    },
+    "walk_6": {
+      "src": "./assets/sprites/khazan/walk_6.png",
+      "w": 158,
+      "h": 187,
+      "anchorX": 87,
+      "footY": 186
+    },
+    "crouch": {
+      "src": "./assets/sprites/khazan/crouch.png",
+      "w": 147,
+      "h": 179,
+      "anchorX": 75,
+      "footY": 178
+    },
+    "crouch_punch": {
+      "src": "./assets/sprites/khazan/crouch_punch.png",
+      "w": 181,
+      "h": 168,
+      "anchorX": 79,
+      "footY": 167
+    },
+    "crouch_kick": {
+      "src": "./assets/sprites/khazan/crouch_kick.png",
+      "w": 191,
+      "h": 138,
+      "anchorX": 93,
+      "footY": 137
+    },
+    "jump": {
+      "src": "./assets/sprites/khazan/jump.png",
+      "w": 145,
+      "h": 195,
+      "anchorX": 73,
+      "footY": 194
+    },
+    "jump_punch": {
+      "src": "./assets/sprites/khazan/jump_punch.png",
+      "w": 165,
+      "h": 182,
+      "anchorX": 81,
+      "footY": 181
+    },
+    "jump_kick": {
+      "src": "./assets/sprites/khazan/jump_kick.png",
+      "w": 191,
+      "h": 153,
+      "anchorX": 92,
+      "footY": 152
+    },
+    "idle_1": {
+      "src": "./assets/sprites/khazan/idle_1.png",
+      "w": 152,
+      "h": 181,
+      "anchorX": 81,
+      "footY": 180
+    },
+    "guard": {
+      "src": "./assets/sprites/khazan/guard.png",
+      "w": 150,
+      "h": 162,
+      "anchorX": 87,
+      "footY": 161
+    },
+    "hit": {
+      "src": "./assets/sprites/khazan/hit.png",
+      "w": 159,
+      "h": 176,
+      "anchorX": 79,
+      "footY": 175
+    },
+    "light_punch": {
+      "src": "./assets/sprites/khazan/light_punch.png",
+      "w": 169,
+      "h": 183,
+      "anchorX": 79,
+      "footY": 182
+    },
+    "heavy_punch": {
+      "src": "./assets/sprites/khazan/heavy_punch.png",
+      "w": 186,
+      "h": 180,
+      "anchorX": 92,
+      "footY": 179
+    },
+    "light_kick": {
+      "src": "./assets/sprites/khazan/light_kick.png",
+      "w": 191,
+      "h": 183,
+      "anchorX": 94,
+      "footY": 182
+    },
+    "heavy_kick": {
+      "src": "./assets/sprites/khazan/heavy_kick.png",
+      "w": 194,
+      "h": 158,
+      "anchorX": 102,
+      "footY": 157
+    },
+    "special_1": {
+      "src": "./assets/sprites/khazan/special_1.png",
+      "w": 135,
+      "h": 155,
+      "anchorX": 63,
+      "footY": 154
+    },
+    "special_2": {
+      "src": "./assets/sprites/khazan/special_2.png",
+      "w": 196,
+      "h": 166,
+      "anchorX": 86,
+      "footY": 165
+    },
+    "ko": {
+      "src": "./assets/sprites/khazan/ko.png",
+      "w": 191,
+      "h": 73,
+      "anchorX": 103,
+      "footY": 72
+    },
+    "victory": {
+      "src": "./assets/sprites/khazan/victory.png",
+      "w": 141,
+      "h": 191,
+      "anchorX": 77,
+      "footY": 190
+    },
+    "idle_2": {
+      "src": "./assets/sprites/khazan/idle_2.png",
+      "w": 152,
+      "h": 181,
+      "anchorX": 81,
+      "footY": 180
+    },
+    "crouch_guard": {
+      "src": "./assets/sprites/khazan/crouch_guard.png",
+      "w": 150,
+      "h": 162,
+      "anchorX": 87,
+      "footY": 161
+    }
+  },
+  "vegeta": {
+    "idle_1": {
+      "src": "./assets/sprites/vegeta/idle_1.png",
+      "w": 122,
+      "h": 186,
+      "anchorX": 56,
+      "footY": 185
+    },
+    "idle_2": {
+      "src": "./assets/sprites/vegeta/idle_2.png",
+      "w": 120,
+      "h": 178,
+      "anchorX": 55,
+      "footY": 177
+    },
+    "walk_1": {
+      "src": "./assets/sprites/vegeta/walk_1.png",
+      "w": 114,
+      "h": 187,
+      "anchorX": 52,
+      "footY": 186
+    },
+    "walk_2": {
+      "src": "./assets/sprites/vegeta/walk_2.png",
+      "w": 121,
+      "h": 188,
+      "anchorX": 55,
+      "footY": 187
+    },
+    "walk_3": {
+      "src": "./assets/sprites/vegeta/walk_3.png",
+      "w": 120,
+      "h": 185,
+      "anchorX": 54,
+      "footY": 184
+    },
+    "walk_4": {
+      "src": "./assets/sprites/vegeta/walk_4.png",
+      "w": 118,
+      "h": 181,
+      "anchorX": 53,
+      "footY": 180
+    },
+    "walk_5": {
+      "src": "./assets/sprites/vegeta/walk_5.png",
+      "w": 114,
+      "h": 188,
+      "anchorX": 52,
+      "footY": 187
+    },
+    "walk_6": {
+      "src": "./assets/sprites/vegeta/walk_6.png",
+      "w": 122,
+      "h": 189,
+      "anchorX": 56,
+      "footY": 188
+    },
+    "light_punch": {
+      "src": "./assets/sprites/vegeta/light_punch.png",
+      "w": 159,
+      "h": 184,
+      "anchorX": 64,
+      "footY": 183
+    },
+    "heavy_punch": {
+      "src": "./assets/sprites/vegeta/heavy_punch.png",
+      "w": 162,
+      "h": 175,
+      "anchorX": 72,
+      "footY": 174
+    },
+    "light_kick": {
+      "src": "./assets/sprites/vegeta/light_kick.png",
+      "w": 154,
+      "h": 188,
+      "anchorX": 62,
+      "footY": 187
+    },
+    "heavy_kick": {
+      "src": "./assets/sprites/vegeta/heavy_kick.png",
+      "w": 191,
+      "h": 183,
+      "anchorX": 79,
+      "footY": 182
+    },
+    "guard": {
+      "src": "./assets/sprites/vegeta/guard.png",
+      "w": 121,
+      "h": 186,
+      "anchorX": 56,
+      "footY": 185
+    },
+    "crouch_guard": {
+      "src": "./assets/sprites/vegeta/crouch_guard.png",
+      "w": 112,
+      "h": 164,
+      "anchorX": 55,
+      "footY": 163
+    },
+    "hit": {
+      "src": "./assets/sprites/vegeta/hit.png",
+      "w": 136,
+      "h": 175,
+      "anchorX": 64,
+      "footY": 174
+    },
+    "knockdown": {
+      "src": "./assets/sprites/vegeta/knockdown.png",
+      "w": 169,
+      "h": 136,
+      "anchorX": 74,
+      "footY": 135
+    },
+    "ko": {
+      "src": "./assets/sprites/vegeta/ko.png",
+      "w": 176,
+      "h": 61,
+      "anchorX": 94,
+      "footY": 60
+    },
+    "crouch": {
+      "src": "./assets/sprites/vegeta/crouch.png",
+      "w": 117,
+      "h": 151,
+      "anchorX": 54,
+      "footY": 150
+    },
+    "crouch_punch": {
+      "src": "./assets/sprites/vegeta/crouch_punch.png",
+      "w": 145,
+      "h": 151,
+      "anchorX": 60,
+      "footY": 150
+    },
+    "crouch_kick": {
+      "src": "./assets/sprites/vegeta/crouch_kick.png",
+      "w": 151,
+      "h": 141,
+      "anchorX": 58,
+      "footY": 140
+    },
+    "jump": {
+      "src": "./assets/sprites/vegeta/jump.png",
+      "w": 110,
+      "h": 174,
+      "anchorX": 51,
+      "footY": 173
+    },
+    "jump_punch": {
+      "src": "./assets/sprites/vegeta/jump_punch.png",
+      "w": 152,
+      "h": 166,
+      "anchorX": 66,
+      "footY": 165
+    },
+    "jump_kick": {
+      "src": "./assets/sprites/vegeta/jump_kick.png",
+      "w": 163,
+      "h": 151,
+      "anchorX": 56,
+      "footY": 150
+    },
+    "special_1": {
+      "src": "./assets/sprites/vegeta/special_1.png",
+      "w": 134,
+      "h": 186,
+      "anchorX": 63,
+      "footY": 185
+    },
+    "special_2": {
+      "src": "./assets/sprites/vegeta/special_2.png",
+      "w": 156,
+      "h": 186,
+      "anchorX": 63,
+      "footY": 185
+    },
+    "victory": {
+      "src": "./assets/sprites/vegeta/victory.png",
+      "w": 95,
+      "h": 194,
+      "anchorX": 47,
+      "footY": 193
+    }
+  },
+  "orlando": {
+    "walk_1": {
+      "src": "./assets/sprites/orlando/walk_1.png",
+      "w": 145,
+      "h": 200,
+      "anchorX": 65,
+      "footY": 199
+    },
+    "walk_2": {
+      "src": "./assets/sprites/orlando/walk_2.png",
+      "w": 132,
+      "h": 198,
+      "anchorX": 67,
+      "footY": 197
+    },
+    "walk_3": {
+      "src": "./assets/sprites/orlando/walk_3.png",
+      "w": 99,
+      "h": 201,
+      "anchorX": 49,
+      "footY": 200
+    },
+    "walk_4": {
+      "src": "./assets/sprites/orlando/walk_4.png",
+      "w": 137,
+      "h": 199,
+      "anchorX": 66,
+      "footY": 198
+    },
+    "walk_5": {
+      "src": "./assets/sprites/orlando/walk_5.png",
+      "w": 134,
+      "h": 199,
+      "anchorX": 71,
+      "footY": 198
+    },
+    "walk_6": {
+      "src": "./assets/sprites/orlando/walk_6.png",
+      "w": 101,
+      "h": 201,
+      "anchorX": 49,
+      "footY": 200
+    },
+    "crouch": {
+      "src": "./assets/sprites/orlando/crouch.png",
+      "w": 124,
+      "h": 162,
+      "anchorX": 61,
+      "footY": 161
+    },
+    "crouch_punch": {
+      "src": "./assets/sprites/orlando/crouch_punch.png",
+      "w": 165,
+      "h": 162,
+      "anchorX": 66,
+      "footY": 161
+    },
+    "crouch_kick": {
+      "src": "./assets/sprites/orlando/crouch_kick.png",
+      "w": 187,
+      "h": 157,
+      "anchorX": 74,
+      "footY": 156
+    },
+    "jump": {
+      "src": "./assets/sprites/orlando/jump.png",
+      "w": 116,
+      "h": 196,
+      "anchorX": 56,
+      "footY": 195
+    },
+    "jump_punch": {
+      "src": "./assets/sprites/orlando/jump_punch.png",
+      "w": 158,
+      "h": 189,
+      "anchorX": 66,
+      "footY": 188
+    },
+    "jump_kick": {
+      "src": "./assets/sprites/orlando/jump_kick.png",
+      "w": 187,
+      "h": 177,
+      "anchorX": 80,
+      "footY": 176
+    },
+    "guard": {
+      "src": "./assets/sprites/orlando/guard.png",
+      "w": 136,
+      "h": 198,
+      "anchorX": 71,
+      "footY": 197
+    },
+    "crouch_guard": {
+      "src": "./assets/sprites/orlando/crouch_guard.png",
+      "w": 105,
+      "h": 151,
+      "anchorX": 53,
+      "footY": 150
+    },
+    "hit": {
+      "src": "./assets/sprites/orlando/hit.png",
+      "w": 139,
+      "h": 189,
+      "anchorX": 67,
+      "footY": 188
+    },
+    "light_punch": {
+      "src": "./assets/sprites/orlando/light_punch.png",
+      "w": 171,
+      "h": 198,
+      "anchorX": 75,
+      "footY": 197
+    },
+    "heavy_punch": {
+      "src": "./assets/sprites/orlando/heavy_punch.png",
+      "w": 204,
+      "h": 190,
+      "anchorX": 79,
+      "footY": 189
+    },
+    "light_kick": {
+      "src": "./assets/sprites/orlando/light_kick.png",
+      "w": 183,
+      "h": 200,
+      "anchorX": 78,
+      "footY": 199
+    },
+    "idle_2": {
+      "src": "./assets/sprites/orlando/idle_2.png",
+      "w": 128,
+      "h": 186,
+      "anchorX": 64,
+      "footY": 185
+    },
+    "heavy_kick": {
+      "src": "./assets/sprites/orlando/heavy_kick.png",
+      "w": 183,
+      "h": 188,
+      "anchorX": 71,
+      "footY": 187
+    },
+    "special_1": {
+      "src": "./assets/sprites/orlando/special_1.png",
+      "w": 149,
+      "h": 168,
+      "anchorX": 68,
+      "footY": 167
+    },
+    "special_2": {
+      "src": "./assets/sprites/orlando/special_2.png",
+      "w": 188,
+      "h": 173,
+      "anchorX": 96,
+      "footY": 172
+    },
+    "ko": {
+      "src": "./assets/sprites/orlando/ko.png",
+      "w": 201,
+      "h": 67,
+      "anchorX": 101,
+      "footY": 66
+    },
+    "victory": {
+      "src": "./assets/sprites/orlando/victory.png",
+      "w": 98,
+      "h": 197,
+      "anchorX": 46,
+      "footY": 196
+    },
+    "idle_1": {
+      "src": "./assets/sprites/orlando/idle_1.png",
+      "w": 133,
+      "h": 193,
+      "anchorX": 68,
+      "footY": 192
+    }
+  },
+  "bolsonaro": {
+    "idle_1": {
+      "src": "./assets/sprites/bolsonaro/idle_1.png",
+      "w": 110,
+      "h": 186,
+      "anchorX": 49,
+      "footY": 185
+    },
+    "walk_1": {
+      "src": "./assets/sprites/bolsonaro/walk_1.png",
+      "w": 125,
+      "h": 188,
+      "anchorX": 64,
+      "footY": 187
+    },
+    "walk_2": {
+      "src": "./assets/sprites/bolsonaro/walk_2.png",
+      "w": 123,
+      "h": 187,
+      "anchorX": 62,
+      "footY": 186
+    },
+    "walk_3": {
+      "src": "./assets/sprites/bolsonaro/walk_3.png",
+      "w": 94,
+      "h": 191,
+      "anchorX": 36,
+      "footY": 190
+    },
+    "walk_4": {
+      "src": "./assets/sprites/bolsonaro/walk_4.png",
+      "w": 126,
+      "h": 189,
+      "anchorX": 63,
+      "footY": 188
+    },
+    "walk_5": {
+      "src": "./assets/sprites/bolsonaro/walk_5.png",
+      "w": 123,
+      "h": 189,
+      "anchorX": 61,
+      "footY": 188
+    },
+    "walk_6": {
+      "src": "./assets/sprites/bolsonaro/walk_6.png",
+      "w": 94,
+      "h": 191,
+      "anchorX": 41,
+      "footY": 190
+    },
+    "crouch": {
+      "src": "./assets/sprites/bolsonaro/crouch.png",
+      "w": 134,
+      "h": 185,
+      "anchorX": 75,
+      "footY": 184
+    },
+    "crouch_punch": {
+      "src": "./assets/sprites/bolsonaro/crouch_punch.png",
+      "w": 174,
+      "h": 184,
+      "anchorX": 83,
+      "footY": 183
+    },
+    "crouch_kick": {
+      "src": "./assets/sprites/bolsonaro/crouch_kick.png",
+      "w": 181,
+      "h": 145,
+      "anchorX": 58,
+      "footY": 144
+    },
+    "jump": {
+      "src": "./assets/sprites/bolsonaro/jump.png",
+      "w": 98,
+      "h": 175,
+      "anchorX": 40,
+      "footY": 174
+    },
+    "jump_punch": {
+      "src": "./assets/sprites/bolsonaro/jump_punch.png",
+      "w": 177,
+      "h": 199,
+      "anchorX": 74,
+      "footY": 198
+    },
+    "jump_kick": {
+      "src": "./assets/sprites/bolsonaro/jump_kick.png",
+      "w": 175,
+      "h": 151,
+      "anchorX": 62,
+      "footY": 150
+    },
+    "guard": {
+      "src": "./assets/sprites/bolsonaro/guard.png",
+      "w": 107,
+      "h": 184,
+      "anchorX": 53,
+      "footY": 183
+    },
+    "crouch_guard": {
+      "src": "./assets/sprites/bolsonaro/crouch_guard.png",
+      "w": 112,
+      "h": 146,
+      "anchorX": 62,
+      "footY": 145
+    },
+    "hit": {
+      "src": "./assets/sprites/bolsonaro/hit.png",
+      "w": 102,
+      "h": 181,
+      "anchorX": 49,
+      "footY": 180
+    },
+    "light_punch": {
+      "src": "./assets/sprites/bolsonaro/light_punch.png",
+      "w": 142,
+      "h": 190,
+      "anchorX": 49,
+      "footY": 189
+    },
+    "heavy_punch": {
+      "src": "./assets/sprites/bolsonaro/heavy_punch.png",
+      "w": 170,
+      "h": 179,
+      "anchorX": 73,
+      "footY": 178
+    },
+    "light_kick": {
+      "src": "./assets/sprites/bolsonaro/light_kick.png",
+      "w": 155,
+      "h": 185,
+      "anchorX": 38,
+      "footY": 184
+    },
+    "idle_2": {
+      "src": "./assets/sprites/bolsonaro/idle_2.png",
+      "w": 109,
+      "h": 185,
+      "anchorX": 49,
+      "footY": 184
+    },
+    "heavy_kick": {
+      "src": "./assets/sprites/bolsonaro/heavy_kick.png",
+      "w": 185,
+      "h": 183,
+      "anchorX": 46,
+      "footY": 182
+    },
+    "special_1": {
+      "src": "./assets/sprites/bolsonaro/special_1.png",
+      "w": 144,
+      "h": 177,
+      "anchorX": 61,
+      "footY": 176
+    },
+    "special_2": {
+      "src": "./assets/sprites/bolsonaro/special_2.png",
+      "w": 158,
+      "h": 170,
+      "anchorX": 49,
+      "footY": 169
+    },
+    "ko": {
+      "src": "./assets/sprites/bolsonaro/ko.png",
+      "w": 197,
+      "h": 56,
+      "anchorX": 99,
+      "footY": 55
+    },
+    "victory": {
+      "src": "./assets/sprites/bolsonaro/victory.png",
+      "w": 98,
+      "h": 197,
+      "anchorX": 43,
+      "footY": 196
+    }
+  },
+  "yujiro": {
+    "idle_1": {
+      "src": "./assets/sprites/yujiro/idle_1.png",
+      "w": 120,
+      "h": 194,
+      "anchorX": 54,
+      "footY": 193
+    },
+    "walk_1": {
+      "src": "./assets/sprites/yujiro/walk_1.png",
+      "w": 135,
+      "h": 191,
+      "anchorX": 72,
+      "footY": 190
+    },
+    "walk_2": {
+      "src": "./assets/sprites/yujiro/walk_2.png",
+      "w": 121,
+      "h": 194,
+      "anchorX": 53,
+      "footY": 193
+    },
+    "walk_3": {
+      "src": "./assets/sprites/yujiro/walk_3.png",
+      "w": 107,
+      "h": 195,
+      "anchorX": 43,
+      "footY": 194
+    },
+    "walk_4": {
+      "src": "./assets/sprites/yujiro/walk_4.png",
+      "w": 127,
+      "h": 191,
+      "anchorX": 60,
+      "footY": 190
+    },
+    "walk_5": {
+      "src": "./assets/sprites/yujiro/walk_5.png",
+      "w": 122,
+      "h": 197,
+      "anchorX": 53,
+      "footY": 196
+    },
+    "walk_6": {
+      "src": "./assets/sprites/yujiro/walk_6.png",
+      "w": 108,
+      "h": 197,
+      "anchorX": 44,
+      "footY": 196
+    },
+    "crouch": {
+      "src": "./assets/sprites/yujiro/crouch.png",
+      "w": 114,
+      "h": 183,
+      "anchorX": 51,
+      "footY": 182
+    },
+    "crouch_punch": {
+      "src": "./assets/sprites/yujiro/crouch_punch.png",
+      "w": 183,
+      "h": 178,
+      "anchorX": 85,
+      "footY": 177
+    },
+    "crouch_kick": {
+      "src": "./assets/sprites/yujiro/crouch_kick.png",
+      "w": 191,
+      "h": 147,
+      "anchorX": 57,
+      "footY": 146
+    },
+    "jump": {
+      "src": "./assets/sprites/yujiro/jump.png",
+      "w": 101,
+      "h": 186,
+      "anchorX": 38,
+      "footY": 185
+    },
+    "jump_punch": {
+      "src": "./assets/sprites/yujiro/jump_punch.png",
+      "w": 166,
+      "h": 183,
+      "anchorX": 68,
+      "footY": 182
+    },
+    "jump_kick": {
+      "src": "./assets/sprites/yujiro/jump_kick.png",
+      "w": 176,
+      "h": 182,
+      "anchorX": 84,
+      "footY": 181
+    },
+    "guard": {
+      "src": "./assets/sprites/yujiro/guard.png",
+      "w": 119,
+      "h": 194,
+      "anchorX": 53,
+      "footY": 193
+    },
+    "crouch_guard": {
+      "src": "./assets/sprites/yujiro/crouch_guard.png",
+      "w": 122,
+      "h": 162,
+      "anchorX": 67,
+      "footY": 161
+    },
+    "hit": {
+      "src": "./assets/sprites/yujiro/hit.png",
+      "w": 120,
+      "h": 188,
+      "anchorX": 57,
+      "footY": 187
+    },
+    "light_punch": {
+      "src": "./assets/sprites/yujiro/light_punch.png",
+      "w": 142,
+      "h": 198,
+      "anchorX": 51,
+      "footY": 197
+    },
+    "heavy_punch": {
+      "src": "./assets/sprites/yujiro/heavy_punch.png",
+      "w": 180,
+      "h": 195,
+      "anchorX": 80,
+      "footY": 194
+    },
+    "light_kick": {
+      "src": "./assets/sprites/yujiro/light_kick.png",
+      "w": 164,
+      "h": 197,
+      "anchorX": 47,
+      "footY": 196
+    },
+    "idle_2": {
+      "src": "./assets/sprites/yujiro/idle_2.png",
+      "w": 120,
+      "h": 194,
+      "anchorX": 53,
+      "footY": 193
+    },
+    "heavy_kick": {
+      "src": "./assets/sprites/yujiro/heavy_kick.png",
+      "w": 190,
+      "h": 187,
+      "anchorX": 50,
+      "footY": 186
+    },
+    "special_1": {
+      "src": "./assets/sprites/yujiro/special_1.png",
+      "w": 127,
+      "h": 190,
+      "anchorX": 59,
+      "footY": 189
+    },
+    "special_2": {
+      "src": "./assets/sprites/yujiro/special_2.png",
+      "w": 111,
+      "h": 191,
+      "anchorX": 57,
+      "footY": 190
+    },
+    "ko": {
+      "src": "./assets/sprites/yujiro/ko.png",
+      "w": 241,
+      "h": 61,
+      "anchorX": 121,
+      "footY": 60
+    },
+    "victory": {
+      "src": "./assets/sprites/yujiro/victory.png",
+      "w": 122,
+      "h": 195,
+      "anchorX": 61,
+      "footY": 194
+    }
+  },
+  "jotaro": {
+    "idle_1": {
+      "src": "./assets/sprites/jotaro/idle_1.png",
+      "w": 81,
+      "h": 196,
+      "anchorX": 37,
+      "footY": 195
+    },
+    "walk_1": {
+      "src": "./assets/sprites/jotaro/walk_1.png",
+      "w": 161,
+      "h": 195,
+      "anchorX": 74,
+      "footY": 194
+    },
+    "walk_2": {
+      "src": "./assets/sprites/jotaro/walk_2.png",
+      "w": 104,
+      "h": 195,
+      "anchorX": 61,
+      "footY": 194
+    },
+    "walk_3": {
+      "src": "./assets/sprites/jotaro/walk_3.png",
+      "w": 86,
+      "h": 195,
+      "anchorX": 44,
+      "footY": 194
+    },
+    "walk_4": {
+      "src": "./assets/sprites/jotaro/walk_4.png",
+      "w": 73,
+      "h": 195,
+      "anchorX": 41,
+      "footY": 194
+    },
+    "walk_5": {
+      "src": "./assets/sprites/jotaro/walk_5.png",
+      "w": 149,
+      "h": 195,
+      "anchorX": 65,
+      "footY": 194
+    },
+    "walk_6": {
+      "src": "./assets/sprites/jotaro/walk_6.png",
+      "w": 109,
+      "h": 195,
+      "anchorX": 66,
+      "footY": 194
+    },
+    "crouch": {
+      "src": "./assets/sprites/jotaro/crouch.png",
+      "w": 142,
+      "h": 155,
+      "anchorX": 74,
+      "footY": 154
+    },
+    "crouch_punch": {
+      "src": "./assets/sprites/jotaro/crouch_punch.png",
+      "w": 200,
+      "h": 158,
+      "anchorX": 88,
+      "footY": 157
+    },
+    "crouch_kick": {
+      "src": "./assets/sprites/jotaro/crouch_kick.png",
+      "w": 213,
+      "h": 148,
+      "anchorX": 68,
+      "footY": 147
+    },
+    "jump": {
+      "src": "./assets/sprites/jotaro/jump.png",
+      "w": 130,
+      "h": 176,
+      "anchorX": 64,
+      "footY": 175
+    },
+    "jump_punch": {
+      "src": "./assets/sprites/jotaro/jump_punch.png",
+      "w": 181,
+      "h": 193,
+      "anchorX": 60,
+      "footY": 192
+    },
+    "jump_kick": {
+      "src": "./assets/sprites/jotaro/jump_kick.png",
+      "w": 221,
+      "h": 163,
+      "anchorX": 69,
+      "footY": 162
+    },
+    "guard": {
+      "src": "./assets/sprites/jotaro/guard.png",
+      "w": 129,
+      "h": 196,
+      "anchorX": 61,
+      "footY": 195
+    },
+    "crouch_guard": {
+      "src": "./assets/sprites/jotaro/crouch_guard.png",
+      "w": 129,
+      "h": 168,
+      "anchorX": 70,
+      "footY": 167
+    },
+    "hit": {
+      "src": "./assets/sprites/jotaro/hit.png",
+      "w": 128,
+      "h": 189,
+      "anchorX": 60,
+      "footY": 188
+    },
+    "light_punch": {
+      "src": "./assets/sprites/jotaro/light_punch.png",
+      "w": 157,
+      "h": 190,
+      "anchorX": 60,
+      "footY": 189
+    },
+    "heavy_punch": {
+      "src": "./assets/sprites/jotaro/heavy_punch.png",
+      "w": 169,
+      "h": 192,
+      "anchorX": 58,
+      "footY": 191
+    },
+    "light_kick": {
+      "src": "./assets/sprites/jotaro/light_kick.png",
+      "w": 188,
+      "h": 193,
+      "anchorX": 53,
+      "footY": 192
+    },
+    "idle_2": {
+      "src": "./assets/sprites/jotaro/idle_2.png",
+      "w": 119,
+      "h": 196,
+      "anchorX": 54,
+      "footY": 195
+    },
+    "heavy_kick": {
+      "src": "./assets/sprites/jotaro/heavy_kick.png",
+      "w": 190,
+      "h": 185,
+      "anchorX": 53,
+      "footY": 184
+    },
+    "special_1": {
+      "src": "./assets/sprites/jotaro/special_1.png",
+      "w": 97,
+      "h": 198,
+      "anchorX": 45,
+      "footY": 197
+    },
+    "special_2": {
+      "src": "./assets/sprites/jotaro/special_2.png",
+      "w": 197,
+      "h": 206,
+      "anchorX": 84,
+      "footY": 205
+    },
+    "ko": {
+      "src": "./assets/sprites/jotaro/ko.png",
+      "w": 212,
+      "h": 60,
+      "anchorX": 106,
+      "footY": 59
+    },
+    "victory": {
+      "src": "./assets/sprites/jotaro/victory.png",
+      "w": 143,
+      "h": 201,
+      "anchorX": 72,
+      "footY": 200
+    }
+  },
+  "gojo": {
+    "idle_1": {
+      "src": "./assets/sprites/gojo/idle_1.png",
+      "w": 66,
+      "h": 196,
+      "anchorX": 31,
+      "footY": 195
+    },
+    "walk_1": {
+      "src": "./assets/sprites/gojo/walk_1.png",
+      "w": 153,
+      "h": 196,
+      "anchorX": 78,
+      "footY": 195
+    },
+    "walk_2": {
+      "src": "./assets/sprites/gojo/walk_2.png",
+      "w": 57,
+      "h": 196,
+      "anchorX": 26,
+      "footY": 195
+    },
+    "walk_3": {
+      "src": "./assets/sprites/gojo/walk_3.png",
+      "w": 139,
+      "h": 196,
+      "anchorX": 67,
+      "footY": 195
+    },
+    "walk_4": {
+      "src": "./assets/sprites/gojo/walk_4.png",
+      "w": 57,
+      "h": 196,
+      "anchorX": 28,
+      "footY": 195
+    },
+    "walk_5": {
+      "src": "./assets/sprites/gojo/walk_5.png",
+      "w": 153,
+      "h": 196,
+      "anchorX": 78,
+      "footY": 195
+    },
+    "walk_6": {
+      "src": "./assets/sprites/gojo/walk_6.png",
+      "w": 57,
+      "h": 196,
+      "anchorX": 26,
+      "footY": 195
+    },
+    "crouch": {
+      "src": "./assets/sprites/gojo/crouch.png",
+      "w": 110,
+      "h": 138,
+      "anchorX": 53,
+      "footY": 137
+    },
+    "crouch_punch": {
+      "src": "./assets/sprites/gojo/crouch_punch.png",
+      "w": 140,
+      "h": 143,
+      "anchorX": 60,
+      "footY": 142
+    },
+    "crouch_kick": {
+      "src": "./assets/sprites/gojo/crouch_kick.png",
+      "w": 188,
+      "h": 122,
+      "anchorX": 63,
+      "footY": 121
+    },
+    "jump": {
+      "src": "./assets/sprites/gojo/jump.png",
+      "w": 98,
+      "h": 176,
+      "anchorX": 46,
+      "footY": 175
+    },
+    "jump_punch": {
+      "src": "./assets/sprites/gojo/jump_punch.png",
+      "w": 167,
+      "h": 182,
+      "anchorX": 95,
+      "footY": 181
+    },
+    "jump_kick": {
+      "src": "./assets/sprites/gojo/jump_kick.png",
+      "w": 187,
+      "h": 146,
+      "anchorX": 54,
+      "footY": 145
+    },
+    "guard": {
+      "src": "./assets/sprites/gojo/guard.png",
+      "w": 102,
+      "h": 196,
+      "anchorX": 47,
+      "footY": 195
+    },
+    "crouch_guard": {
+      "src": "./assets/sprites/gojo/crouch_guard.png",
+      "w": 99,
+      "h": 145,
+      "anchorX": 48,
+      "footY": 144
+    },
+    "hit": {
+      "src": "./assets/sprites/gojo/hit.png",
+      "w": 103,
+      "h": 184,
+      "anchorX": 51,
+      "footY": 183
+    },
+    "light_punch": {
+      "src": "./assets/sprites/gojo/light_punch.png",
+      "w": 149,
+      "h": 194,
+      "anchorX": 65,
+      "footY": 193
+    },
+    "heavy_punch": {
+      "src": "./assets/sprites/gojo/heavy_punch.png",
+      "w": 169,
+      "h": 198,
+      "anchorX": 72,
+      "footY": 197
+    },
+    "light_kick": {
+      "src": "./assets/sprites/gojo/light_kick.png",
+      "w": 173,
+      "h": 194,
+      "anchorX": 41,
+      "footY": 193
+    },
+    "idle_2": {
+      "src": "./assets/sprites/gojo/idle_2.png",
+      "w": 72,
+      "h": 196,
+      "anchorX": 35,
+      "footY": 195
+    },
+    "heavy_kick": {
+      "src": "./assets/sprites/gojo/heavy_kick.png",
+      "w": 179,
+      "h": 191,
+      "anchorX": 92,
+      "footY": 190
+    },
+    "special_1": {
+      "src": "./assets/sprites/gojo/special_1.png",
+      "w": 240,
+      "h": 333,
+      "anchorX": 120,
+      "footY": 332
+    },
+    "special_2": {
+      "src": "./assets/sprites/gojo/special_2.png",
+      "w": 133,
+      "h": 196,
+      "anchorX": 66,
+      "footY": 195
+    },
+    "ko": {
+      "src": "./assets/sprites/gojo/ko.png",
+      "w": 202,
+      "h": 51,
+      "anchorX": 101,
+      "footY": 50
+    },
+    "victory": {
+      "src": "./assets/sprites/gojo/victory.png",
+      "w": 95,
+      "h": 202,
+      "anchorX": 50,
+      "footY": 201
+    }
+  },
+  "sukuna": {
+    "idle_1": {
+      "src": "./assets/sprites/sukuna/idle_1.png",
+      "w": 103,
+      "h": 198,
+      "anchorX": 53,
+      "footY": 197
+    },
+    "walk_1": {
+      "src": "./assets/sprites/sukuna/walk_1.png",
+      "w": 132,
+      "h": 198,
+      "anchorX": 71,
+      "footY": 197
+    },
+    "walk_2": {
+      "src": "./assets/sprites/sukuna/walk_2.png",
+      "w": 87,
+      "h": 198,
+      "anchorX": 46,
+      "footY": 197
+    },
+    "walk_3": {
+      "src": "./assets/sprites/sukuna/walk_3.png",
+      "w": 117,
+      "h": 198,
+      "anchorX": 78,
+      "footY": 197
+    },
+    "walk_4": {
+      "src": "./assets/sprites/sukuna/walk_4.png",
+      "w": 125,
+      "h": 198,
+      "anchorX": 69,
+      "footY": 197
+    },
+    "walk_5": {
+      "src": "./assets/sprites/sukuna/walk_5.png",
+      "w": 87,
+      "h": 198,
+      "anchorX": 48,
+      "footY": 197
+    },
+    "walk_6": {
+      "src": "./assets/sprites/sukuna/walk_6.png",
+      "w": 117,
+      "h": 198,
+      "anchorX": 78,
+      "footY": 197
+    },
+    "crouch": {
+      "src": "./assets/sprites/sukuna/crouch.png",
+      "w": 115,
+      "h": 146,
+      "anchorX": 55,
+      "footY": 145
+    },
+    "crouch_punch": {
+      "src": "./assets/sprites/sukuna/crouch_punch.png",
+      "w": 167,
+      "h": 143,
+      "anchorX": 66,
+      "footY": 142
+    },
+    "crouch_kick": {
+      "src": "./assets/sprites/sukuna/crouch_kick.png",
+      "w": 180,
+      "h": 127,
+      "anchorX": 57,
+      "footY": 126
+    },
+    "jump": {
+      "src": "./assets/sprites/sukuna/jump.png",
+      "w": 124,
+      "h": 178,
+      "anchorX": 56,
+      "footY": 177
+    },
+    "jump_punch": {
+      "src": "./assets/sprites/sukuna/jump_punch.png",
+      "w": 132,
+      "h": 183,
+      "anchorX": 59,
+      "footY": 182
+    },
+    "jump_kick": {
+      "src": "./assets/sprites/sukuna/jump_kick.png",
+      "w": 183,
+      "h": 119,
+      "anchorX": 63,
+      "footY": 118
+    },
+    "guard": {
+      "src": "./assets/sprites/sukuna/guard.png",
+      "w": 117,
+      "h": 198,
+      "anchorX": 58,
+      "footY": 197
+    },
+    "crouch_guard": {
+      "src": "./assets/sprites/sukuna/crouch_guard.png",
+      "w": 124,
+      "h": 147,
+      "anchorX": 65,
+      "footY": 146
+    },
+    "hit": {
+      "src": "./assets/sprites/sukuna/hit.png",
+      "w": 124,
+      "h": 182,
+      "anchorX": 61,
+      "footY": 181
+    },
+    "light_punch": {
+      "src": "./assets/sprites/sukuna/light_punch.png",
+      "w": 165,
+      "h": 194,
+      "anchorX": 80,
+      "footY": 193
+    },
+    "heavy_punch": {
+      "src": "./assets/sprites/sukuna/heavy_punch.png",
+      "w": 174,
+      "h": 194,
+      "anchorX": 72,
+      "footY": 193
+    },
+    "light_kick": {
+      "src": "./assets/sprites/sukuna/light_kick.png",
+      "w": 183,
+      "h": 195,
+      "anchorX": 55,
+      "footY": 194
+    },
+    "idle_2": {
+      "src": "./assets/sprites/sukuna/idle_2.png",
+      "w": 97,
+      "h": 198,
+      "anchorX": 55,
+      "footY": 197
+    },
+    "heavy_kick": {
+      "src": "./assets/sprites/sukuna/heavy_kick.png",
+      "w": 218,
+      "h": 191,
+      "anchorX": 95,
+      "footY": 190
+    },
+    "special_1": {
+      "src": "./assets/sprites/sukuna/special_1.png",
+      "w": 256,
+      "h": 257,
+      "anchorX": 128,
+      "footY": 256
+    },
+    "special_2": {
+      "src": "./assets/sprites/sukuna/special_2.png",
+      "w": 202,
+      "h": 183,
+      "anchorX": 89,
+      "footY": 182
+    },
+    "ko": {
+      "src": "./assets/sprites/sukuna/ko.png",
+      "w": 234,
+      "h": 71,
+      "anchorX": 117,
+      "footY": 70
+    },
+    "victory": {
+      "src": "./assets/sprites/sukuna/victory.png",
+      "w": 108,
+      "h": 198,
+      "anchorX": 58,
+      "footY": 197
+    }
+  },
+  "light": {
+    "idle_1": {
+      "src": "./assets/sprites/light/idle_1.png",
+      "w": 91,
+      "h": 192,
+      "anchorX": 35,
+      "footY": 191
+    },
+    "walk_1": {
+      "src": "./assets/sprites/light/walk_1.png",
+      "w": 131,
+      "h": 192,
+      "anchorX": 66,
+      "footY": 191
+    },
+    "walk_2": {
+      "src": "./assets/sprites/light/walk_2.png",
+      "w": 96,
+      "h": 192,
+      "anchorX": 57,
+      "footY": 191
+    },
+    "walk_3": {
+      "src": "./assets/sprites/light/walk_3.png",
+      "w": 87,
+      "h": 192,
+      "anchorX": 46,
+      "footY": 191
+    },
+    "walk_4": {
+      "src": "./assets/sprites/light/walk_4.png",
+      "w": 119,
+      "h": 192,
+      "anchorX": 62,
+      "footY": 191
+    },
+    "walk_5": {
+      "src": "./assets/sprites/light/walk_5.png",
+      "w": 92,
+      "h": 192,
+      "anchorX": 54,
+      "footY": 191
+    },
+    "walk_6": {
+      "src": "./assets/sprites/light/walk_6.png",
+      "w": 117,
+      "h": 192,
+      "anchorX": 62,
+      "footY": 191
+    },
+    "crouch": {
+      "src": "./assets/sprites/light/crouch.png",
+      "w": 119,
+      "h": 165,
+      "anchorX": 61,
+      "footY": 164
+    },
+    "crouch_punch": {
+      "src": "./assets/sprites/light/crouch_punch.png",
+      "w": 173,
+      "h": 167,
+      "anchorX": 75,
+      "footY": 166
+    },
+    "crouch_kick": {
+      "src": "./assets/sprites/light/crouch_kick.png",
+      "w": 200,
+      "h": 157,
+      "anchorX": 48,
+      "footY": 156
+    },
+    "jump": {
+      "src": "./assets/sprites/light/jump.png",
+      "w": 138,
+      "h": 162,
+      "anchorX": 85,
+      "footY": 161
+    },
+    "jump_punch": {
+      "src": "./assets/sprites/light/jump_punch.png",
+      "w": 134,
+      "h": 215,
+      "anchorX": 44,
+      "footY": 214
+    },
+    "jump_kick": {
+      "src": "./assets/sprites/light/jump_kick.png",
+      "w": 205,
+      "h": 160,
+      "anchorX": 60,
+      "footY": 159
+    },
+    "guard": {
+      "src": "./assets/sprites/light/guard.png",
+      "w": 110,
+      "h": 192,
+      "anchorX": 54,
+      "footY": 191
+    },
+    "crouch_guard": {
+      "src": "./assets/sprites/light/crouch_guard.png",
+      "w": 113,
+      "h": 159,
+      "anchorX": 66,
+      "footY": 158
+    },
+    "hit": {
+      "src": "./assets/sprites/light/hit.png",
+      "w": 113,
+      "h": 184,
+      "anchorX": 51,
+      "footY": 183
+    },
+    "light_punch": {
+      "src": "./assets/sprites/light/light_punch.png",
+      "w": 163,
+      "h": 185,
+      "anchorX": 94,
+      "footY": 184
+    },
+    "heavy_punch": {
+      "src": "./assets/sprites/light/heavy_punch.png",
+      "w": 179,
+      "h": 189,
+      "anchorX": 70,
+      "footY": 188
+    },
+    "light_kick": {
+      "src": "./assets/sprites/light/light_kick.png",
+      "w": 172,
+      "h": 185,
+      "anchorX": 44,
+      "footY": 184
+    },
+    "idle_2": {
+      "src": "./assets/sprites/light/idle_2.png",
+      "w": 85,
+      "h": 192,
+      "anchorX": 31,
+      "footY": 191
+    },
+    "heavy_kick": {
+      "src": "./assets/sprites/light/heavy_kick.png",
+      "w": 180,
+      "h": 181,
+      "anchorX": 72,
+      "footY": 180
+    },
+    "special_1": {
+      "src": "./assets/sprites/light/special_1.png",
+      "w": 256,
+      "h": 259,
+      "anchorX": 128,
+      "footY": 258
+    },
+    "ko": {
+      "src": "./assets/sprites/light/ko.png",
+      "w": 233,
+      "h": 65,
+      "anchorX": 117,
+      "footY": 64
+    },
+    "victory": {
+      "src": "./assets/sprites/light/victory.png",
+      "w": 124,
+      "h": 192,
+      "anchorX": 67,
+      "footY": 191
+    },
+    "special_2": {
+      "src": "./assets/sprites/light/special_2.png",
+      "w": 167,
+      "h": 192,
+      "anchorX": 79,
+      "footY": 191
+    }
+  },
+  "madara": {
+    "idle_1": {
+      "src": "./assets/sprites/madara/idle_1.png",
+      "w": 87,
+      "h": 196,
+      "anchorX": 46,
+      "footY": 195
+    },
+    "walk_1": {
+      "src": "./assets/sprites/madara/walk_1.png",
+      "w": 114,
+      "h": 196,
+      "anchorX": 47,
+      "footY": 195
+    },
+    "walk_2": {
+      "src": "./assets/sprites/madara/walk_2.png",
+      "w": 89,
+      "h": 196,
+      "anchorX": 48,
+      "footY": 195
+    },
+    "walk_3": {
+      "src": "./assets/sprites/madara/walk_3.png",
+      "w": 95,
+      "h": 196,
+      "anchorX": 46,
+      "footY": 195
+    },
+    "walk_4": {
+      "src": "./assets/sprites/madara/walk_4.png",
+      "w": 107,
+      "h": 196,
+      "anchorX": 44,
+      "footY": 195
+    },
+    "walk_5": {
+      "src": "./assets/sprites/madara/walk_5.png",
+      "w": 84,
+      "h": 196,
+      "anchorX": 44,
+      "footY": 195
+    },
+    "walk_6": {
+      "src": "./assets/sprites/madara/walk_6.png",
+      "w": 98,
+      "h": 196,
+      "anchorX": 44,
+      "footY": 195
+    },
+    "crouch": {
+      "src": "./assets/sprites/madara/crouch.png",
+      "w": 123,
+      "h": 169,
+      "anchorX": 64,
+      "footY": 168
+    },
+    "crouch_punch": {
+      "src": "./assets/sprites/madara/crouch_punch.png",
+      "w": 202,
+      "h": 167,
+      "anchorX": 95,
+      "footY": 166
+    },
+    "crouch_kick": {
+      "src": "./assets/sprites/madara/crouch_kick.png",
+      "w": 198,
+      "h": 153,
+      "anchorX": 68,
+      "footY": 152
+    },
+    "jump": {
+      "src": "./assets/sprites/madara/jump.png",
+      "w": 116,
+      "h": 166,
+      "anchorX": 55,
+      "footY": 165
+    },
+    "jump_punch": {
+      "src": "./assets/sprites/madara/jump_punch.png",
+      "w": 111,
+      "h": 216,
+      "anchorX": 54,
+      "footY": 215
+    },
+    "jump_kick": {
+      "src": "./assets/sprites/madara/jump_kick.png",
+      "w": 201,
+      "h": 147,
+      "anchorX": 70,
+      "footY": 146
+    },
+    "guard": {
+      "src": "./assets/sprites/madara/guard.png",
+      "w": 117,
+      "h": 196,
+      "anchorX": 49,
+      "footY": 195
+    },
+    "crouch_guard": {
+      "src": "./assets/sprites/madara/crouch_guard.png",
+      "w": 131,
+      "h": 176,
+      "anchorX": 73,
+      "footY": 175
+    },
+    "hit": {
+      "src": "./assets/sprites/madara/hit.png",
+      "w": 129,
+      "h": 185,
+      "anchorX": 58,
+      "footY": 184
+    },
+    "light_punch": {
+      "src": "./assets/sprites/madara/light_punch.png",
+      "w": 146,
+      "h": 184,
+      "anchorX": 52,
+      "footY": 183
+    },
+    "heavy_punch": {
+      "src": "./assets/sprites/madara/heavy_punch.png",
+      "w": 147,
+      "h": 185,
+      "anchorX": 61,
+      "footY": 184
+    },
+    "light_kick": {
+      "src": "./assets/sprites/madara/light_kick.png",
+      "w": 160,
+      "h": 188,
+      "anchorX": 47,
+      "footY": 187
+    },
+    "idle_2": {
+      "src": "./assets/sprites/madara/idle_2.png",
+      "w": 94,
+      "h": 196,
+      "anchorX": 45,
+      "footY": 195
+    },
+    "heavy_kick": {
+      "src": "./assets/sprites/madara/heavy_kick.png",
+      "w": 184,
+      "h": 189,
+      "anchorX": 56,
+      "footY": 188
+    },
+    "special_1": {
+      "src": "./assets/sprites/madara/special_1.png",
+      "w": 256,
+      "h": 254,
+      "anchorX": 128,
+      "footY": 253
+    },
+    "special_2": {
+      "src": "./assets/sprites/madara/special_2.png",
+      "w": 128,
+      "h": 197,
+      "anchorX": 64,
+      "footY": 196
+    },
+    "ko": {
+      "src": "./assets/sprites/madara/ko.png",
+      "w": 224,
+      "h": 57,
+      "anchorX": 112,
+      "footY": 56
+    },
+    "victory": {
+      "src": "./assets/sprites/madara/victory.png",
+      "w": 102,
+      "h": 196,
+      "anchorX": 52,
+      "footY": 195
+    }
+  }
+}

@@ -1,0 +1,616 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  background: radial-gradient(circle at center, #111827 0%, #030712 100%);
+  overflow: hidden;
+  touch-action: none;
+  font-family: 'Press Start 2P', monospace;
+}
+
+#app {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100dvh;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right)
+    env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+#stage-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+#game-canvas {
+  width: min(98vw, calc(96dvh * 16 / 9));
+  height: auto;
+  max-height: 96dvh;
+  aspect-ratio: 16 / 9;
+  border: 3px solid #334155;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.85), 0 0 18px rgba(56, 189, 248, 0.2);
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  background: #090d16;
+  touch-action: none;
+}
+
+/* Top utility bar — stays clear of HP bars & touch controls */
+#mobile-top-bar {
+  position: fixed;
+  top: max(8px, env(safe-area-inset-top));
+  right: max(10px, env(safe-area-inset-right));
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  z-index: 30;
+}
+
+.util-btn {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 8px;
+  color: #f8fafc;
+  background: rgba(15, 23, 42, 0.8);
+  border: 2px solid rgba(148, 163, 184, 0.55);
+  border-radius: 8px;
+  padding: 6px 9px;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  transition: transform 0.08s ease, border-color 0.12s ease;
+}
+
+.util-btn:active {
+  transform: scale(0.93);
+  border-color: #fde047;
+}
+
+.install-btn {
+  display: none;
+  background: linear-gradient(180deg, #eab308 0%, #b45309 100%);
+  border-color: #fef08a;
+  color: #090d16;
+  box-shadow: 0 0 12px rgba(250, 204, 21, 0.45);
+}
+
+.install-btn.visible {
+  display: inline-flex;
+  align-items: center;
+}
+
+@media (pointer: coarse) and (orientation: landscape), (max-height: 520px) {
+  /* Move utility bar to bottom-center between analog stick and attack buttons so top HP bars stay 100% clear */
+  #mobile-top-bar {
+    top: auto;
+    right: auto;
+    left: 50%;
+    bottom: max(6px, env(safe-area-inset-bottom));
+    transform: translateX(-50%);
+  }
+}
+
+/* Touch Controls Container — visible on touch screens or when toggled on */
+#touch-controls {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 20;
+  display: none;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 0 max(16px, env(safe-area-inset-right))
+    max(14px, env(safe-area-inset-bottom))
+    max(16px, env(safe-area-inset-left));
+}
+
+body.touch-enabled #touch-controls {
+  display: flex;
+}
+
+@media (pointer: coarse), (max-width: 920px) {
+  #touch-controls {
+    display: flex;
+  }
+
+  #game-canvas {
+    width: 100vw;
+    max-height: 100dvh;
+    border: none;
+  }
+}
+
+/* Portrait phone layout: canvas at top, big ergonomic controls below */
+@media (orientation: portrait) and (max-width: 768px) {
+  #stage-wrap {
+    align-items: flex-start;
+    padding-top: 44px;
+  }
+
+  #touch-controls {
+    padding-bottom: max(28px, env(safe-area-inset-bottom));
+  }
+}
+
+/* Left Virtual Analog Joystick */
+#joystick-zone {
+  pointer-events: auto;
+  width: 154px;
+  height: 154px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: none;
+}
+
+#joystick-base {
+  position: relative;
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at center,
+    rgba(30, 41, 59, 0.58) 0%,
+    rgba(15, 23, 42, 0.82) 70%,
+    rgba(56, 189, 248, 0.22) 100%
+  );
+  border: 3px solid rgba(148, 163, 184, 0.55);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6), inset 0 0 18px rgba(56, 189, 248, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.joy-ring {
+  position: absolute;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  border: 2px dashed rgba(255, 255, 255, 0.18);
+  pointer-events: none;
+}
+
+#joystick-knob {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #f8fafc 0%, #38bdf8 48%, #0369a1 100%);
+  border: 3px solid #0f172a;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.7), 0 0 14px rgba(56, 189, 248, 0.55);
+  transform: translate3d(0, 0, 0);
+  transition: box-shadow 0.08s ease;
+  pointer-events: none;
+}
+
+#joystick-base.active {
+  border-color: #38bdf8;
+}
+
+#joystick-base.active #joystick-knob {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.8), 0 0 22px rgba(250, 204, 21, 0.85);
+}
+
+/* Right Arcade Attack Buttons with Punch & Kick Icons */
+#attack-zone {
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  touch-action: none;
+}
+
+.atk-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 68px);
+  grid-template-rows: repeat(2, 68px);
+  gap: 12px;
+}
+
+.atk-btn {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  border: 3px solid rgba(255, 255, 255, 0.8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  cursor: pointer;
+  touch-action: none;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.65), inset 0 2px 6px rgba(255, 255, 255, 0.35);
+  transition: transform 0.06s ease, filter 0.08s ease;
+  opacity: 0.9;
+}
+
+.atk-btn:active,
+.atk-btn.pressed {
+  transform: scale(0.9);
+  filter: brightness(1.25);
+  opacity: 1;
+}
+
+.atk-icon {
+  width: 30px;
+  height: 30px;
+  pointer-events: none;
+}
+
+.atk-tag {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 6.5px;
+  color: #ffffff;
+  text-shadow: 0 1px 2px #000;
+  letter-spacing: 0.2px;
+  pointer-events: none;
+}
+
+/* Punch Buttons (Warm Yellow / Red) */
+.atk-lp {
+  background: radial-gradient(circle at 30% 25%, #fde047 0%, #eab308 65%, #a16207 100%);
+  color: #fffbeb;
+}
+
+.atk-hp {
+  background: radial-gradient(circle at 30% 25%, #fb7185 0%, #ef4444 65%, #991b1b 100%);
+  color: #fff1f2;
+}
+
+/* Kick Buttons (Cool Cyan / Purple) */
+.atk-lk {
+  background: radial-gradient(circle at 30% 25%, #38bdf8 0%, #0284c7 65%, #075985 100%);
+  color: #f0f9ff;
+}
+
+.atk-hk {
+  background: radial-gradient(circle at 30% 25%, #c084fc 0%, #9333ea 65%, #581c87 100%);
+  color: #faf5ff;
+}
+
+/* Special Button */
+.atk-sp {
+  width: 60px;
+  height: 44px;
+  border-radius: 22px;
+  flex-direction: row;
+  gap: 4px;
+  background: radial-gradient(circle at 30% 25%, #fde047 0%, #f97316 70%, #b91c1c 100%);
+  color: #ffffff;
+  border-color: #fde047;
+  box-shadow: 0 0 16px rgba(250, 204, 21, 0.55), 0 4px 12px rgba(0, 0, 0, 0.65);
+}
+
+.atk-sp .atk-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.atk-sp .atk-tag {
+  font-size: 7px;
+}
+
+@media (max-height: 460px) {
+  #joystick-zone {
+    width: 126px;
+    height: 126px;
+  }
+  #joystick-base {
+    width: 110px;
+    height: 110px;
+  }
+  #joystick-knob {
+    width: 46px;
+    height: 46px;
+  }
+  .atk-grid {
+    grid-template-columns: repeat(2, 56px);
+    grid-template-rows: repeat(2, 56px);
+    gap: 8px;
+  }
+  .atk-btn {
+    width: 56px;
+    height: 56px;
+  }
+  .atk-icon {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* ── Online Room Modal ── */
+.hidden {
+  display: none !important;
+}
+
+.online-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgba(3, 7, 18, 0.84);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  overflow-y: auto;
+}
+
+.online-card {
+  width: min(560px, 96vw);
+  background: linear-gradient(180deg, #0f172a 0%, #090d16 100%);
+  border: 3px solid #fde047;
+  border-radius: 12px;
+  padding: 18px;
+  color: #f8fafc;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.9), 0 0 24px rgba(56, 189, 248, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.online-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #1e293b;
+  padding-bottom: 10px;
+}
+
+.online-header h2 {
+  font-size: 16px;
+  color: #fde047;
+}
+
+.online-close {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 9px;
+  color: #f8fafc;
+  background: #334155;
+  border: 2px solid #64748b;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.online-status {
+  font-size: 9px;
+  line-height: 1.6;
+  color: #38bdf8;
+  text-align: center;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+
+.online-status.error {
+  color: #fb7185;
+  border-color: #e11d48;
+}
+
+.online-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.online-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.online-col h3 {
+  font-size: 10px;
+  color: #cbd5e1;
+}
+
+.online-divider {
+  text-align: center;
+  font-size: 9px;
+  color: #64748b;
+}
+
+.online-btn {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  padding: 11px 14px;
+  border-radius: 8px;
+  border: 2px solid #94a3b8;
+  background: #1e293b;
+  color: #f8fafc;
+  cursor: pointer;
+  transition: transform 0.08s ease, filter 0.1s ease;
+}
+
+.online-btn:active {
+  transform: scale(0.96);
+}
+
+.online-btn.primary {
+  background: linear-gradient(180deg, #eab308 0%, #ca8a04 100%);
+  border-color: #fef08a;
+  color: #090d16;
+}
+
+.online-btn.accent {
+  background: linear-gradient(180deg, #0284c7 0%, #0369a1 100%);
+  border-color: #7dd3fc;
+  color: #ffffff;
+}
+
+.online-btn.small {
+  font-size: 8px;
+  padding: 8px 10px;
+}
+
+.online-btn.full {
+  width: 100%;
+}
+
+.room-code-box {
+  background: rgba(250, 204, 21, 0.12);
+  border: 2px dashed #fde047;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+.room-code-label {
+  font-size: 8px;
+  color: #cbd5e1;
+}
+
+.room-code-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#room-code-display {
+  font-size: 22px;
+  letter-spacing: 4px;
+  color: #fde047;
+}
+
+.join-row {
+  display: flex;
+  gap: 8px;
+}
+
+#room-code-input {
+  flex: 1;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 14px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #475569;
+  background: #020617;
+  color: #fde047;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+#room-code-input:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+.lobby-role-bar {
+  display: flex;
+  justify-content: space-between;
+  font-size: 8px;
+  color: #94a3b8;
+}
+
+.lobby-fighters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 2px solid #334155;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.lobby-slot {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.slot-title {
+  font-size: 8px;
+}
+.slot-title.p1 {
+  color: #fde047;
+}
+.slot-title.p2 {
+  color: #38bdf8;
+}
+
+.lobby-slot strong {
+  font-size: 13px;
+  color: #ffffff;
+}
+
+.ready-pill {
+  font-size: 7px;
+  padding: 4px 6px;
+  border-radius: 4px;
+  background: #1e293b;
+  color: #94a3b8;
+}
+
+.ready-pill.ready {
+  background: #15803d;
+  color: #dcfce7;
+}
+
+.lobby-vs {
+  font-size: 14px;
+  color: #ef4444;
+}
+
+.lobby-picker-label {
+  font-size: 8px;
+  color: #cbd5e1;
+}
+
+.lobby-roster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.roster-btn {
+  flex: 1 1 88px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 9px;
+  padding: 9px 6px;
+  border-radius: 6px;
+  border: 2px solid #475569;
+  background: #1e293b;
+  color: #f8fafc;
+  cursor: pointer;
+}
+
+.roster-btn.selected {
+  border-color: #fde047;
+  background: rgba(250, 204, 21, 0.2);
+  color: #fde047;
+}
+
+.lobby-arena-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 8px;
+  color: #cbd5e1;
+}
+
